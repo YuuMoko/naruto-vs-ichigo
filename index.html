@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>死神 VS 火影灵感 2D 格斗原型</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="hud-panel" aria-label="游戏说明">
+        <div>
+          <p class="eyebrow">本地 / 在线双人格斗原型</p>
+          <h1>影刃对决</h1>
+        </div>
+        <button id="restartButton" type="button">重新开始</button>
+      </section>
+
+      <section class="online-panel" aria-label="在线对战">
+        <div>
+          <strong>在线对战</strong>
+          <span id="onlineStatus">本地模式</span>
+        </div>
+        <div class="online-actions">
+          <button id="createRoomButton" type="button">创建房间</button>
+          <input id="roomCodeInput" type="text" maxlength="4" placeholder="房间码" aria-label="房间码" />
+          <button id="joinRoomButton" type="button">加入房间</button>
+          <button id="leaveRoomButton" type="button" disabled>离开在线</button>
+        </div>
+      </section>
+
+      <canvas
+        id="gameCanvas"
+        width="960"
+        height="540"
+        aria-label="2D 格斗游戏画布"
+      ></canvas>
+
+      <section class="controls" aria-label="控制方式">
+        <div>
+          <strong>旋涡鸣人</strong>
+          <span>A/D 移动 · W 跳跃 · S 防御 · J 轻击 · K 重击 · L 螺旋丸 · S+L 爆发 · Shift/U 冲刺</span>
+        </div>
+        <div>
+          <strong>黑崎一护</strong>
+          <span>←/→ 移动 · ↑ 跳跃 · ↓ 防御 · / 或 , 轻击 · . 重击 · Enter 月牙天冲 · ↓+Enter 爆发 · 右 Shift 冲刺</span>
+        </div>
+        <div>
+          <strong>回合</strong>
+          <span>本地可同键盘双人；在线模式双方都可用左侧键位，房间满两人后开打</span>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
